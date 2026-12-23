@@ -13,7 +13,7 @@ from pathlib import Path
 
 DB_HOST = "localhost"
 DB_USER = "root"
-DB_PASSWORD = "NEha$$2806"  # Replace with your MySQL root password
+DB_PASSWORD = "******"  # Replace with your MySQL root password
 DB_NAME = "hotel_management"
 
 NAVY = "#123B67"
